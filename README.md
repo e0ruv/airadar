@@ -8,7 +8,7 @@ Live: https://e0ruv.github.io/airadar/
 ```
 airadar/
 ├─ index.html              # 앱 셸 (히어로 · 검색 · 필터 · 카드 그리드 · 생태계 링크)
-├─ css/style.css           # 다크 레이더 UI (#09090d + violet/cyan, Apple 시스템 폰트)
+├─ css/style.css           # 화이트·라이트 에디토리얼 UI (#ffffff + 헤어라인 #e5e5e7, 단일 액센트 #0066ff, Apple 시스템 폰트)
 ├─ js/app.js               # data/items.json 로드 → 카테고리·요금·검색 필터 → 카드 렌더
 ├─ data/items.json         # 검증된 항목 20개 + meta(updated_at, count, update_note)
 ├─ icons/                  # favicon.svg · apple-touch-icon.png · og-image.png

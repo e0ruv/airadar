@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#09090d">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
 <title>AIRadar — 검증된 무료 AI 툴·오픈소스 레이더</title>
 <meta name="description" content="무료 AI 툴, 무료 플랜, 오픈소스를 공식 페이지에서 직접 확인한 조건 그대로 모은 AI 레이더. 오디오·음악, 이미지·영상, 코딩·웹, 디자인·생산성 20개 항목을 2026-12-25 기준으로 검증했습니다.">
 <meta name="robots" content="index,follow">
@@ -12,7 +13,7 @@
 <meta property="og:site_name" content="AIRadar">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="AIRadar — 검증된 무료 AI 툴·오픈소스 레이더">
-<meta property="og:description" content="과장 없는 무료 AI 툴 디렉터리. 공식 페이지에서 확인한 무료 조건만 20개 항목으로 정리했습니다.">
+<meta property="og:description" content="공식 페이지에서 확인한 무료 AI 툴·무료 플랜·오픈소스를 20개 항목으로 정리한 디렉터리.">
 <meta property="og:url" content="https://e0ruv.github.io/airadar/">
 <meta property="og:image" content="https://e0ruv.github.io/airadar/icons/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -25,7 +26,7 @@
 <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="css/style.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,32 +40,22 @@
 </script>
 </head>
 <body>
-<div class="bg-aura" aria-hidden="true"></div>
-<div class="bg-grid" aria-hidden="true"></div>
-
 <header class="topbar">
   <a class="brand" href="./" aria-label="AIRadar 홈">
     <span class="brand-mark" aria-hidden="true">
       <svg viewBox="0 0 64 64" role="img">
-        <defs>
-          <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#a78bfa"/>
-            <stop offset="1" stop-color="#38e1ff"/>
-          </linearGradient>
-        </defs>
-        <rect x="1" y="1" width="62" height="62" rx="17" fill="#0c0c16" stroke="rgba(255,255,255,.14)"/>
-        <circle cx="32" cy="32" r="21" fill="none" stroke="url(#rg)" stroke-opacity=".35" stroke-width="1.6"/>
-        <circle cx="32" cy="32" r="13" fill="none" stroke="url(#rg)" stroke-opacity=".55" stroke-width="1.6"/>
-        <circle cx="32" cy="32" r="5" fill="none" stroke="url(#rg)" stroke-opacity=".8" stroke-width="1.6"/>
-        <path d="M32 32 L32 11 A21 21 0 0 1 50.2 21.5 Z" fill="url(#rg)" fill-opacity=".28"/>
-        <path d="M32 32 L50.2 21.5" stroke="url(#rg)" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="32" cy="32" r="2.6" fill="#c4b5fd"/>
-        <circle cx="43.5" cy="22.5" r="2.4" fill="#38e1ff"/>
+        <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="#ffffff" stroke="#e5e5e7" stroke-width="2.4"/>
+        <circle cx="32" cy="32" r="19" fill="none" stroke="#111111" stroke-opacity=".2" stroke-width="2"/>
+        <circle cx="32" cy="32" r="11" fill="none" stroke="#111111" stroke-opacity=".42" stroke-width="2"/>
+        <path d="M32 32 L32 13 A19 19 0 0 1 45.4 18.6 Z" fill="#0066ff" fill-opacity=".14"/>
+        <path d="M32 32 L45.4 18.6" stroke="#111111" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="32" cy="32" r="3" fill="#111111"/>
+        <circle cx="41.5" cy="20.5" r="2.6" fill="#0066ff"/>
       </svg>
     </span>
     <span class="brand-text">
       <strong>AIRadar</strong>
-      <small>FREE AI TOOL RADAR</small>
+      <small>무료 AI 툴 디렉터리</small>
     </span>
   </a>
   <span class="verified-pill" id="topVerified"><span class="dot" aria-hidden="true"></span><span id="topVerifiedText">확인 중…</span></span>
@@ -72,9 +63,8 @@
 
 <main class="wrap">
   <section class="hero" aria-labelledby="heroTitle">
-    <p class="eyebrow">CURATED · VERIFIED · NO FAKE DEALS</p>
     <h1 id="heroTitle">돈 안 드는 AI,<br><span class="grad">직접 확인해서</span> 모았습니다.</h1>
-    <p class="lede">무료 AI 툴·무료 플랜·오픈소스를 각 공식 페이지에서 확인한 조건 그대로 정리한 레이더. 과장된 할인도, 가짜 마감도, 가짜 제휴 링크도 없습니다.</p>
+    <p class="lede">무료 AI 툴·무료 플랜·오픈소스를 각 공식 페이지에서 직접 확인한 조건 그대로 정리했습니다. 카드마다 마지막으로 확인한 날짜와 무료 조건을 함께 표시합니다.</p>
     <dl class="hero-stats">
       <div class="stat"><dt>검증 항목</dt><dd id="statCount">–</dd></div>
       <div class="stat"><dt>카테고리</dt><dd id="statCats">4</dd></div>
@@ -162,6 +152,6 @@
 
 <noscript><p class="noscript">AIRadar는 JavaScript로 <code>data/items.json</code>을 읽어 목록을 그립니다. JavaScript를 켜거나 <a href="data/items.json">data/items.json</a>을 직접 열어 보세요.</p></noscript>
 
-<script src="js/app.js?v=1" defer></script>
+<script src="js/app.js?v=2" defer></script>
 </body>
 </html>
