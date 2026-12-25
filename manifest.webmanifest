@@ -1,0 +1,15 @@
+{
+  "name": "AIRadar — 무료 AI 툴 레이더",
+  "short_name": "AIRadar",
+  "description": "공식 페이지에서 직접 확인한 무료 AI 툴·무료 플랜·오픈소스 디렉터리",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09090d",
+  "theme_color": "#09090d",
+  "icons": [
+    { "src": "icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
